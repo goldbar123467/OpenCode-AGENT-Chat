@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/schemas/config.json",
+  "mcp": {
+    "agent-chat": {
+      "type": "local",
+      "command": [
+        "/home/ubuntu/projects/opencode-agent-chat/opencode-agent-chat",
+        "--db",
+        "/home/ubuntu/.agent-chat/chat.db"
+      ],
+      "enabled": true
+    }
+  }
+}

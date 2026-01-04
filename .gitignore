@@ -1,0 +1,16 @@
+# Binaries
+opencode-agent-chat
+*.exe
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
